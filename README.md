@@ -1,46 +1,45 @@
-# 📘 Lista de 60 Questões em Java — Lógica e Programação Orientada a Objetos
+# 📘 Lista de 60 Questões em Java — Atividade Acadêmica (Uninassau)
 
-Bem-vindo(a) ao repositório com **60 exercícios de Java**, focados em fortalecer sua base em **lógica de programação**, **estruturas básicas**, **POO (Programação Orientada a Objetos)** e resolução de problemas.  
-Ideal para iniciantes, estudantes e quem está montando portfólio ou se preparando para processos seletivos.
+Este repositório contém uma **lista com 60 questões em Java**, desenvolvida como **atividade da disciplina de Programação / Lógica de Programação** durante o curso na **Faculdade Uninassau**.
+
+O objetivo do projeto é praticar lógica, pensamento computacional e fundamentos da linguagem Java por meio de exercícios progressivos.
 
 ---
 
-## 🚀 Objetivo
-Este projeto foi criado para ajudar no estudo prático de Java, oferecendo uma sequência progressiva de exercícios que evoluem do básico ao intermediário.
+## 🚀 Objetivo da Atividade
+A proposta desta atividade acadêmica é reforçar:
 
-Cada exercício desenvolve:
 - Raciocínio lógico  
-- Conhecimento da linguagem  
-- Organização do código  
-- Uso correto de classes e métodos  
-- Boas práticas de programação  
+- Compreensão da sintaxe da linguagem Java  
+- Estruturas de controle e repetição  
+- Manipulação de vetores e matrizes  
+- Uso de métodos  
+- Noções básicas de Programação Orientada a Objetos  
 
 ---
 
-## 🗂️ Conteúdos abordados
+## 🗂️ Conteúdos Abordados
 
 ### ✔️ Fundamentos de Java
-- Variáveis e tipos de dados  
-- Entrada e saída  
+- Variáveis e tipos primitivos  
+- Entrada e saída de dados  
 - Operadores aritméticos e lógicos  
 
 ### ✔️ Controle de Fluxo
-- `if / else`  
-- `switch`  
-- Laços: `for`, `while`, `do-while`  
+- Condicionais (`if`, `else`, `switch`)  
+- Estruturas de repetição (`for`, `while`, `do-while`)  
 
 ### ✔️ Vetores e Matrizes
-- Arrays unidimensionais  
+- Arrays  
 - Matrizes  
-- Contagem, soma, busca, ordenação simples  
+- Contagens, somas e buscas  
 
 ### ✔️ Métodos e Funções
 - Criação de métodos  
 - Parâmetros e retorno  
-- Sobrecarga simples  
 
-### ✔️ Programação Orientada a Objetos
+### ✔️ Introdução à POO
 - Classes e objetos  
-- Atributos e métodos  
-- Encapsulamento  
-- Construtores  
+- Atributos e métodos básicos  
+
+---
